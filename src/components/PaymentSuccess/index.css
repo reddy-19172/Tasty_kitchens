@@ -1,0 +1,53 @@
+.payment-success-container {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  text-align: center;
+  padding: 16px;
+}
+
+.payment-success-image {
+  width: 30px;
+  margin-bottom: 10px;
+}
+
+.payment-success-container h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+.payment-success-container p {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.go-home-button {
+  background-color: #f7931e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Mobile */
+@media screen and (max-width: 576px) {
+  .payment-success-image {
+    width: 220px;
+  }
+
+  .payment-success-container h1 {
+    font-size: 20px;
+  }
+
+  .payment-success-container p {
+    font-size: 14px;
+  }
+}

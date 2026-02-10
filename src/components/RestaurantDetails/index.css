@@ -1,0 +1,103 @@
+.restaurant-banner {
+  width: 100%;
+  height: 280px;
+  background-image: url('https://res.cloudinary.com/dvsamfblz/image/upload/v1769324909/Frame_279_mc3vwf.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 24px 48px;
+  gap: 24px;
+  position: relative;
+}
+
+.restaurant-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+.restaurant-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.restaurant-banner-image {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.restaurant-banner-content {
+  color: #ffffff;
+  max-width: 600px;
+}
+
+.banner-name {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.banner-cuisine,
+.banner-location {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.banner-stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 16px;
+}
+
+.rating-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.star-icon {
+  color: #f7931e;
+}
+
+.rating-text,
+.reviews-text,
+.cost-text,
+.cost-label {
+  font-size: 14px;
+  margin: 0;
+}
+
+.food-items-list {
+  list-style-type: none;
+  padding: 24px 48px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.restaurant-details-container {
+  width: 100%;
+  padding-top: 80px;
+}
+
+@media screen and (max-width: 767px) {
+  .restaurant-banner {
+    flex-direction: column;
+    height: auto;
+    padding: 24px;
+  }
+
+  .restaurant-banner-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .food-items-list {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+}

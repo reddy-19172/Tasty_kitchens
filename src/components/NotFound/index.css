@@ -1,0 +1,38 @@
+.not-found-container {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.not-found-image {
+  width: 260px;
+  margin-bottom: 24px;
+}
+
+.not-found-heading {
+  font-family: 'Roboto';
+  font-size: 28px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.not-found-description {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.home-page-button {
+  background-color: #f7931e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}

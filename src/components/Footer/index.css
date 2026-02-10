@@ -1,0 +1,42 @@
+.footer-container {
+  background-color: #0f172a;
+  padding: 32px 16px;
+  text-align: center;
+}
+.logoconatainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo {
+  width: 50px;
+  height: 43px;
+  color: white;
+  padding-right: 15px;
+}
+
+.footer-heading {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.footer-description {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.social-icons-container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.social-icon {
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+}

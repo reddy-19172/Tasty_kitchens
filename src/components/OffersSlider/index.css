@@ -1,0 +1,28 @@
+.offers-slider-container {
+  width: 100%;
+  margin-bottom: 32px;
+}
+
+.offer-slide {
+  width: 100%;
+}
+
+.offer-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media screen and (max-width: 768px) {
+  .offer-image {
+    height: 180px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .offer-image {
+    height: 150px;
+    border-radius: 8px;
+  }
+}

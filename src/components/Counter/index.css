@@ -1,0 +1,35 @@
+.counter-container {
+  margin-top: 8px;
+}
+
+.add-button {
+  background-color: transparent;
+  border: 1px solid #f7931e;
+  color: #f7931e;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.counter-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.counter-button {
+  background-color: transparent;
+  border: 1px solid #f7931e;
+  color: #f7931e;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.counter-quantity {
+  font-size: 14px;
+  font-weight: 500;
+}
